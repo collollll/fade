@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/custom.js"></script>
+  </head>
+  <body>
+    <div class="slider">
+      <ul class="panel">
+        <li class="panel01">panel01</li>
+        <li class="panel02">panel02</li>
+        <li class="panel03">panel03</li>
+        <li class="panel04">panel04</li>
+      </ul>
+      <ul class="navi">
+        <li class="on"><a href="#"></a></li>
+        <li><a href="#"></a></li>
+        <li><a href="#"></a></li>
+        <li><a href="#"></a></li>
+      </ul>
+      <ul class="arr">
+        <li class="prev">
+          <a href="#"><i class="fa-solid fa-circle-chevron-left"></i></a>
+        </li>
+        <li class="bar">
+          <div class="left"></div>
+          <!-- .left랑 .right를 div가 아니라 span으로 넣었으면 굳이 .bar에 flex 안줘도 될듯? span이 인라인이니까? -->
+          <div class="back">
+            <span></span>
+          </div>
+          <div class="right"></div>
+        </li>
+        <li class="next">
+          <a href="#"><i class="fa-solid fa-circle-chevron-right"></i></a>
+        </li>
+      </ul>
+
+      <!-- 
+
+      내가 잡은 <li class="bar"> 부분을 쌤은 이렇게 넣었음
+       >>
+
+      <li>
+        <span>1</span>
+        <div class="bar">
+          <div></div>
+        </div>
+        <span>4</span>
+      </li> 
+
+      **
+      쌤은 이거 위치 잡을 때 앱솔루트 사용했음
+      -->
+    </div>
+  </body>
+</html>

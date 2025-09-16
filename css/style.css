@@ -1,0 +1,116 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*전체*/
+.slider {
+  width: 600px;
+  height: 600px;
+  border: 1px solid red;
+  position: relative;
+  margin: 50px auto;
+  /* align-content: center; */
+}
+
+/*메인사진*/
+.panel {
+  width: 100%;
+  height: 100%;
+  position: relative;
+} /* 아차 아차차 패널에도 너비높이 줬어야 했나??? 글구 여기에 포지션 렐러티브 줄 생각을 못했네 슬라이더가 아니라 여기에 렐러티브 주는게 맞는 것 같긴 하다 */
+.panel li {
+  width: 100%;
+  /* height: 600px; */
+  height: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: none;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+} /* 그냥 display none으로만 하고 싶긴 한데... 
+-> 슬라이드 하려면 앱솔로 띄워야 한다는데? */
+
+.panel .panel01 {
+  background-image: url(../img/pic1.jpg);
+  display: block;
+}
+.panel .panel02 {
+  background-image: url(../img/pic2.jpg);
+}
+.panel .panel03 {
+  background-image: url(../img/pic3.jpg);
+}
+.panel .panel04 {
+  background-image: url(../img/pic4.jpg);
+}
+
+/*하단 내비바*/
+.navi {
+  display: flex;
+  gap: 15px;
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  /* background-color: yellow; */
+}
+.navi li {
+  width: 15px;
+  aspect-ratio: 1/1;
+  border-radius: 30px;
+  background-color: #ddd;
+}
+.navi li a {
+  width: 15px;
+  aspect-ratio: 1/1;
+  border-radius: 30px;
+  display: block;
+} /* 흠... a에 설정을 안넣어주니까 크기가 0*0이 되고 그래서 손가락이 안뜸 -> 설정을 넣어줌
+-> a에 설정 넣었으니까 li의 설정을 없애려고 했는데 그러니까 배경색 넣는게 애매해져서 그냥 둘이 중복으로 넣게 됨... */
+.navi li.on {
+  background-color: red;
+} /* 난 걍 첫번째 자식에 red 넣는 걸로 했었는데, 보니까 나중에 클릭하면 색 바뀌게 하려면 클래스를 쓰는게 나음. 제이쿼리도 고려하면서 짤 것!!!! */
+
+/*좌우 화살표*/
+.arr {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* position: relative; */
+  margin-top: 20px;
+}
+.arr li {
+  /* position: absolute; */
+  /* bottom: -100px;
+  transform: translateY(-50%); */
+  font-size: 35px;
+}
+/*좌우 화살표_중간 슬라이드 바*/
+.arr .bar {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+}
+.arr .bar .back {
+  width: 300px;
+  height: 5px;
+  background-color: #eee;
+  margin: 0px 15px;
+}
+.arr .bar span {
+  width: calc(100% / 4 * 1);
+  height: 100%;
+  background-color: blue;
+  display: block;
+}
